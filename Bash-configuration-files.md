@@ -5,4 +5,6 @@ source ~/my_config.cfg
 ```
 or
 
+```
 . ~/my_config.cfg
+```
