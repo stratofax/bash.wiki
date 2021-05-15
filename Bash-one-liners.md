@@ -1,4 +1,13 @@
-Powerful bash commands that only need one line.
+Powerful and useful bash commands that only need one line.
+
+## Remove trailing slash
+
+```
+# remove a (single) trailing slash on a string if there is one
+STR="/some/example/path-with-slash/"
+echo "${STR%/}"
+```
+Thanks to [One liner for adding or removing trailing slash of a string in Bash](https://gist.github.com/jmmitchell/a6eacafadefb5292c9abdadc8bab7852)
 
 ## Updating Ubuntu
 
