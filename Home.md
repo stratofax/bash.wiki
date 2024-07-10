@@ -1,4 +1,4 @@
-Welcome to my bash wiki! This repo is where I collect and maintain my favorite bash scripts. 
+Welcome to the **bash** repo wiki! This repo is where I collect and maintain my favorite bash scripts. 
 
 This Bash Wiki is a great place to collect bash tips and tricks that _aren't_ scripts. These include:
 
